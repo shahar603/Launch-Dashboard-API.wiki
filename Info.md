@@ -1,4 +1,4 @@
-# Queries that supply information about the API
+### Queries that supply information about the API
 
 
 

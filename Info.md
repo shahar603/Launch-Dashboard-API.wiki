@@ -10,7 +10,7 @@
 ## V1 Information
 #### JSON Information about version 1 of Launch Dashboard API
 
-`http://api.launchdashboard.space/v1`
+`https://api.launchdashboard.space/v1`
 
 ##### Example Response
 

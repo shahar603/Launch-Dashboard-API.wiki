@@ -140,3 +140,20 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
 When given just the `company` query parameter, a list with every launch from the given launch provider are being returned.
 
 When a launch is identified using `company` and `flight_number`, `mission_id` or `launch_library_id`, only the info about that launch is being returned
+
+### Query format
+
+* `https://api.launchdashboard.space/v1/launches/info/{company}`
+* `https://api.launchdashboard.space/v1/launches/info/{company}?flight_number={flight_number}`
+* `https://api.launchdashboard.space/v1/launches/info/{company}?mission_name={mission_name}`
+* `https://api.launchdashboard.space/v1/launches/info/{company}?launch_library_id={launch_library_id}`
+### Example
+
+<u>**Query**</u>
+
+`curl -s https://api.launchdashboard.space/v1/launches/info/spacex?flight_number=25`
+
+<u>**Response**</u>
+```javascript
+{"mission_id":"orbcomm og2","name":"Orbcomm OG2 Mission 2","flight_number":25,"launch_library_id":226}
+```

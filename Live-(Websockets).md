@@ -32,7 +32,7 @@ The `telemetryType` array contains all the room names (see socket.io rooms) that
 
 |Param|Sample|Type|Description|
 |---|---|---|---|
-|type|`raw`|`string`|The room name|
+|type|`raw`|`string`|The room's name|
 |start|`15`|`number`|Get telemetry that came after T+start seconds|
 |end|`45`|`number`|Get telemetry that came before T+end seconds|
 
@@ -47,3 +47,25 @@ The `telemetryType` array contains all the room names (see socket.io rooms) that
 {"time":5.099,"velocity":15.277,"altitude":0,"acceleration":4.025879917184263,"velocity_y":0,"velocity_x":15.277,"downrange_distance":0.031889235333333335,"angle":0,"lat":34.6321341644907,"lon":-120.61041236876297,"q":142.94927301019712},
 {"time":6.166,"velocity":19.722,"altitude":0,"acceleration":4.303000968054212,"velocity_y":0,"velocity_x":19.722,"downrange_distance":0.05057902833333334,"angle":0,"lat":34.63221455414301,"lon":-120.61023324250273,"q":238.2361722881886}]
 ```
+
+
+
+## Get telemetry in real time
+
+#### The Launch Dashboard API uses Websockets to sent real time telemetry
+
+### Connect to Launch Dashboard API Websocket
+
+Establish a connection to `https://api.launchdashboard.space`
+
+### Join a room
+
+To get telemetry in real time, you have to join a room. 
+The room's name describes the type of data that is being sent in it.
+To find the available rooms use the `/live/info` endpoint (see endpoint documentation above).
+
+To join a room emit the following event:
+
+|Event Name|args|Example|
+|---|---|---|
+|`join`|List of room names|`join,["raw", "analysed"]`|

@@ -1,4 +1,4 @@
-## Webcast and analysed telemetry of rocket launches from SpaceX and Rocketlab.
+## Webcast and analysed telemetry of rocket launches
 
 ## Telemetry From a Launch
 #### Get all available telemetry (webcast, analysed and events) of a single launch.

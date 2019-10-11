@@ -148,6 +148,24 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
 * `https://api.launchdashboard.space/v1/launches/latest/{company}`
 
 
+### Query Parameters
+
+|Param|Sample|Type|Description|
+|---|---|---|---|
+|company|`spacex`|`string`|The launch provider's name. Used for identification|
+|mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
+|flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
+|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+|start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
+|end|`419`,`meco`|`number`,`string`|End time/event of the returned telemetry|
+|start_offset|`5`,`-6`|`number`|Time to add to the `start` field (or the time at the event)|
+|end_offset|`5`,`-6`|`number`|Time to add to the `end` field (or the time at the event)|
+|event|`meco`|`string`|Return only the telemetry at the moment of the event|
+|event_offset|`3`,`-2`|`number`|Time to add to the `event` field|
+|frame_rate|`215|`number`|Frequency of the data points in the returned telemetry|
+|interval|`2`|`number`|Time between each data points in the returned telemetry|
+|stage|`1`|`number`|Return only telemetry from the given stage|
+
 ### Example
 
 <u>**Query**</u>
@@ -214,6 +232,17 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 * `https://api.launchdashboard.space/v1/launches/info/{company}?flight_number={flight_number}`
 * `https://api.launchdashboard.space/v1/launches/info/{company}?mission_id={mission_id}`
 * `https://api.launchdashboard.space/v1/launches/info/{company}?launch_library_id={launch_library_id}`
+
+### Query Parameters
+
+|Param|Sample|Type|Description|
+|---|---|---|---|
+|company|`spacex`|`string`|The launch provider's name. Used for identification|
+|mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
+|flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
+|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+
+
 ### Example
 
 <u>**Query**</u>

@@ -66,3 +66,12 @@ Get the webcast telemetry from SpaceX's 83rd flight (AMOS-17)
  ]
 }
 ```
+
+
+Fields in the raw telemetry
+
+|Name|Description|
+|---|---|
+time|Time since launch|
+|velocity|Velocity of the rocket|
+|altitude|Altitude of the rocket|

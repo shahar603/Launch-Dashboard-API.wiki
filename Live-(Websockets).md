@@ -69,3 +69,8 @@ To join a room emit the following event:
 |Event Name|args|Example|
 |---|---|---|
 |`join`|List of room names|`join,["raw", "analysed"]`|
+
+
+### Receive telemetry
+
+After you've joined a room, to receive infomation from it listen to events with that room's name

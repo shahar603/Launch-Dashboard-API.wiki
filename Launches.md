@@ -2,14 +2,14 @@
 
 ## Telemetry From a Launch
 #### Get all available telemetry (webcast, analysed and events) of a single launch.
-Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_name` or `launch_library_id` query parameter. You can also ommit the `company` parameter by supplying only the `launch_library_id` query parameter.
+Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also ommit the `company` parameter by supplying only the `launch_library_id` query parameter.
 
 See `Comapny` endpoint to 
 
 ### Query format
 
 * `https://api.launchdashboard.space/v1/launches/{company}?flight_number={flight_number}`
-* `https://api.launchdashboard.space/v1/launches/{company}?mission_name={mission_name}`
+* `https://api.launchdashboard.space/v1/launches/{company}?mission_id={mission_id}`
 * `https://api.launchdashboard.space/v1/launches/{company}?launch_library_id={launch_library_id}`
 * `https://api.launchdashboard.space/v1/launches?launch_library_id={launch_library_id}`
 
@@ -19,7 +19,7 @@ See `Comapny` endpoint to
 |Param|Sample|Type|Description|
 |---|---|---|---|
 |company|`spacex`|`string`|The launch provider's name. Used for identification|
-|mission_name|`crs-18`|`string`|Identification using the mission name|
+|mission_id|`crs-18`|`string`|Identification using the mission name|
 |flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight|
 |launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
 |start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
@@ -158,7 +158,7 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 
 * `https://api.launchdashboard.space/v1/launches/info/{company}`
 * `https://api.launchdashboard.space/v1/launches/info/{company}?flight_number={flight_number}`
-* `https://api.launchdashboard.space/v1/launches/info/{company}?mission_name={mission_name}`
+* `https://api.launchdashboard.space/v1/launches/info/{company}?mission_id={mission_id}`
 * `https://api.launchdashboard.space/v1/launches/info/{company}?launch_library_id={launch_library_id}`
 ### Example
 

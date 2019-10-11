@@ -16,7 +16,20 @@ See `Comapny` endpoint to
 
 ### Query Parameters
 
-
+|Param|Sample|Type|Description|
+|---|---|---|---|
+|company|`spacex`|`string`|The launch provider's name. Used for identification|
+|mission_name|`crs-18`|`string`|Identification using the mission name|
+|flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight|
+|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+|start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
+|end|`419`,`meco`|`number`,`string`|End time/event of the returned telemetry|
+|start_offset|`5`,`-6`|`number`|Time to add to the `start` field (or the time at the event)|
+|end_offset|`5`,`-6`|`number`|Time to add to the `end` field (or the time at the event)|
+|event|`meco`|`string`|Return only the telemetry at the moment of the event|
+|event_offset|`3`,`-2`|`number`|Time to add to the `event` field|
+|frame_rate|`215|`number`|Frequency of the data points in the returned telemetry|
+|interval|`2`|`number`|Time between each data points in the returned telemetry|
 
 ### Example
 

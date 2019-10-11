@@ -19,8 +19,8 @@ See `Comapny` endpoint to
 |Param|Sample|Type|Description|
 |---|---|---|---|
 |company|`spacex`|`string`|The launch provider's name. Used for identification|
-|mission_id|`crs-18`|`string`|Identification using the mission name|
-|flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight|
+|mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
+|flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
 |launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
 |start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
 |end|`419`,`meco`|`number`,`string`|End time/event of the returned telemetry|
@@ -30,8 +30,13 @@ See `Comapny` endpoint to
 |event_offset|`3`,`-2`|`number`|Time to add to the `event` field|
 |frame_rate|`215|`number`|Frequency of the data points in the returned telemetry|
 |interval|`2`|`number`|Time between each data points in the returned telemetry|
+|stage|`1`|`number`|Return only telemetry from the given stage|
 
-### Example
+### Examples
+
+<u>**Example 1**</u>
+
+Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Query**</u>
 
@@ -79,6 +84,55 @@ See `Comapny` endpoint to
     { "key": "meco", "time": 169 },
     ...
   ]
+}
+```
+
+
+<u>**Example 2**</u>
+
+Get the second stage telemetry at 0.5 second intervals from the SpaceX JASON-3 mission from 3 seconds before MECO up to 1 second after MECO
+
+<u>**Query**</u>
+
+`https://api.launchdashboard.space/v1/launches/spacex?mission_id=jason-3&start=meco&start_offset=-3&end=ses1&end_offset=1&interval=0.5&stage=2 | jq`
+
+```javascript
+{
+    "mission_id": "jason-3",
+    "name": "Jason-3",
+    "flight_number": 26,
+    "launch_library_id": 155,
+    "raw": [
+        {
+            "stage": 2,
+            "telemetry": [
+                { "time": 152.033, "velocity": 1641.944, "altitude": 63.1 },
+                { "time": 152.533, "velocity": 1656.111, "altitude": 63.6 },
+                { "time": 153.033, "velocity": 1671.388, "altitude": 64.2},
+                ...
+                { "time": 165.566, "velocity": 1647.5, "altitude": 78.7},
+                { "time": 166.199, "velocity": 1647.5, "altitude": 79.3 },
+                { "time": 166.699, "velocity": 1647.777, "altitude": 79.9 }
+            ]
+        }
+    ],
+    "analysed": [
+        {
+            "stage": 2,
+            "telemetry": [
+                { "time": 152, "velocity": 1641.944, "altitude": 63.05, "velocity_y": 1158.321, "velocity_x": 1167.458, "acceleration": 35.044, "downrange_distance": 39.826, "angle": 44.823, "q": 0 },
+                { "time": 153, "velocity": 1671.388, "altitude": 64.221, "velocity_y": 1170.478, "velocity_x": 1185.725, "acceleration": 34.613, "downrange_distance": 41.002, "angle": 44.634, "q": 0 },
+                ...
+                { "time": 166, "velocity": 1647.643, "altitude": 79.085, "velocity_y": 1114.019, "velocity_x": 1225.002, "acceleration": 4.521, "downrange_distance": 56.868, "angle": 42.143, "q": 0 },
+                { "time": 167, "velocity": 1648.229, "altitude": 80.25, "velocity_y": 1108.967, "velocity_x": 1227.206, "acceleration": 6.63, "downrange_distance": 58.094, "angle": 41.954, "q": 0 }
+            ]
+        }
+    ],
+    "events": [
+        { "key": "maxq", "time": 79 },
+        { "key": "throttle_down_start", "time": null},
+        ...
+    ]
 }
 ```
 

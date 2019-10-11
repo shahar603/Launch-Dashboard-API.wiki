@@ -4,8 +4,6 @@
 #### Get all available telemetry (webcast, analysed and events) of a single launch.
 Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also ommit the `company` parameter by supplying only the `launch_library_id` query parameter.
 
-See `Comapny` endpoint to 
-
 ### Query format
 
 * `https://api.launchdashboard.space/v1/launches/{company}?flight_number={flight_number}`

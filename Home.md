@@ -25,7 +25,7 @@ The API is just one component in a bigger project called Launch Dashboard. Launc
 
 ### Why is launch X missing?
 
-This can be caused by a varaity of reasons. Maybe the launch does not contain telemetry, maybe not one has noticed it or maybe not one could extract the telemetry due to OCR issues. If you have a request for a launch or a launch provider to be added to the API, please comment about it in the [Features, Data and Telemetry Suggestions
+This can be caused by a varaity of reasons. Maybe the launch does not contain telemetry, maybe no one has noticed it or maybe no one could extract the telemetry due to OCR issues. If you have a request for a launch or a launch provider to be added to the API, please comment about it in the [Features, Data and Telemetry Suggestions
 ](https://github.com/shahar603/Launch-Dashboard-API/issues/17) issue.
 
 ### I have telemetry from a rocket launch that I want to share. Can Launch Dashboard API host it?

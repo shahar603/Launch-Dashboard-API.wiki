@@ -17,11 +17,11 @@ I do not log any information about the users of the API or the requests made to 
 
 ### What is Launch Dashboard API?
 
-The Launch Dashboard API is a REST API that contains telemetry from webcasts of rocket lauches, both past and in real time using websockets. Currently all the data in the API has been captured using OCR.
+The Launch Dashboard API is a REST API that contains telemetry from webcasts of rocket launches, both past and in real time using websockets. Currently all the data in the API has been captured using OCR.
 
 ### Why is the API called Launch Dashboard?
 
-The API is just one component in a bigget project called Launch Dashboard. Launch Dashboard will be a site that will overlay information about rocket launches in real time. It will be fully customizable and use (as one of its sources), the webcast telemetry broadcasted by the Launch Dashboard API. That's why it's not called something like: "Rocket Telemetry API"
+The API is just one component in a bigger project called Launch Dashboard. Launch Dashboard will be a site that will overlay information about rocket launches in real time. It will be fully customizable and use (as one of its sources), the webcast telemetry broadcasted by the Launch Dashboard API. That's why it's not called something like: "Rocket Telemetry API"
 
 ### Why is launch X missing?
 
@@ -33,7 +33,7 @@ This can be caused by a varaity of reasons. Maybe the launch does not contain te
 **YES!** That's the point of the Launch Dashboard API. If you have telemetry of a launch that isn't covered in the API, or that is of higher quality than that in the API, please comment about your it in the [Features, Data and Telemetry Suggestions
 ](https://github.com/shahar603/Launch-Dashboard-API/issues/17) issue.
 
-Note: All telemetry has to be acquired from public sources. <u>Proprietary data will **not** be hosted by Lauch Dashboard API</u>
+Note: All telemetry has to be acquired from public sources. <u>Proprietary data will **not** be hosted by Launch Dashboard API</u>
 
 
 ### I want to contribute to the Launch Dashboard API

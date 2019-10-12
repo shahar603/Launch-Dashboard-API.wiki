@@ -33,7 +33,7 @@ This can be caused by a varaity of reasons. Maybe the launch does not contain te
 **YES!** That's the point of the Launch Dashboard API. If you have telemetry of a launch that isn't covered in the API, or that is of higher quality than that in the API, please comment about your it in the [Features, Data and Telemetry Suggestions
 ](https://github.com/shahar603/Launch-Dashboard-API/issues/17) issue.
 
-Note: All telemetry has to be acquired from public sources. <u>Proprietry data will **not** be hosted by Lauch Dashboard API</u>
+Note: All telemetry has to be acquired from public sources. <u>Proprietary data will **not** be hosted by Lauch Dashboard API</u>
 
 
 ### I want to contribute to the Launch Dashboard API

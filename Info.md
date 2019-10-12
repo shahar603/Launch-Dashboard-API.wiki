@@ -15,13 +15,15 @@
 ##### Example Response
 
 ```json
-{
-  "project_name": "Launch Dashboard API",
-  "version": "1.0.0",
-  "project_link": "https://github.com/shahar603/Launch-Dashboard-API",
-  "docs": "https://github.com/shahar603/Launch-Dashboard-API/wiki",
-  "organization": "r/SpaceX",
-  "organization_link": "https://github.com/r-spacex",
-  "description": "Open Source REST API for SpaceX webcast telemetry created by u/Shahar603"
-}
+Welcome to the Launch Dashboard API!
+
+For more information about endpoints, data, and usage, see the docs linked below:
+
+Docs: https://documenter.getpostman.com/view/6536395/S11Htyq1
+
+GitHub: https://github.com/shahar603/Launch-Dashboard-API
+
+Reddit: https://www.reddit.com/r/spacex
+
+SpaceX: https://www.spacex.com/
 ```

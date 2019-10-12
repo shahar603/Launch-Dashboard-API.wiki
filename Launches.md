@@ -88,7 +88,7 @@ Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Example 2**</u>
 
-Get the second stage telemetry at 0.5 second intervals from the SpaceX JASON-3 mission from 3 seconds before MECO up to 1 second after MECO
+Get the second stage telemetry at 0.5 second intervals from the SpaceX JASON-3 mission from 3 seconds before MECO up to 1 second after SES1 (Second Engine Start 1)
 
 <u>**Query**</u>
 

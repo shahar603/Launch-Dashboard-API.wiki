@@ -74,3 +74,30 @@ To join a room emit the following event:
 ### Receive telemetry
 
 After you've joined a room, to receive infomation from it listen to events with that room's name
+
+
+## Example
+
+### A Node.js client that connects to Launch Dashboard API and received telemetry (both `raw` and `analysed`) in real time and prints them
+
+```javascript
+//client.js
+var io = require('socket.io-client');
+var socket = io.connect('https://api.launchdashboard.space', {reconnect: true});
+
+// Add a connect listener
+socket.on('connect', function () {    
+    socket.emit('join', ['raw', 'analysed']);
+    console.log("joined");
+});
+
+// Add a listen to raw telemetry 
+socket.on('raw', function(data) {
+    console.log(data);
+});
+
+// Add a listen to analysed telemetry 
+socket.on('analysed', function(data) {
+    console.log(data);
+});
+```

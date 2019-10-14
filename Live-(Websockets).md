@@ -78,7 +78,7 @@ After you've joined a room, to receive infomation from it listen to events with 
 
 ## Example
 
-### A Node.js client that connects to Launch Dashboard API and received telemetry (both `raw` and `analysed`) in real time and prints them
+#### A Node.js client that connects to Launch Dashboard API and received telemetry (both `raw` and `analysed`) in real time and prints them
 
 ```javascript
 //client.js

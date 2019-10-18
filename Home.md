@@ -11,7 +11,7 @@ No authentication is required to request telemetry (both live and offline).
 
 ## Privacy 
 
-I do not log any information about the users of the API or the requests made to the API. Any change to this will be documented here. No Identifiable information about the users of the API will ever be logged (for example: IP addresses). If you want to be mentioned as a user of the API in the README please contact me at help@launchdashboard.space.
+I do not log any information about the users of the API. Every request is logged for optimization of the API but the logs do not contain identifying information. Any change to this will be documented here. No Identifiable information about the users of the API will ever be logged (for example: IP addresses). If you want to be mentioned as a user of the API in the README please contact me at help@launchdashboard.space.
 
 ## FAQ
 

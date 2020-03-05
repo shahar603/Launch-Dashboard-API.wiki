@@ -34,10 +34,6 @@ Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
 <u>**Response**</u>
 ```javascript
 {
-  "mission_id": "amos-17",
-  "name": "Amos-17",
-  "flight_number": 83,
-  "launch_library_id": 1388,
   "events": [
     { "key": "maxq", "time": 66 },
     { "key": "throttle_down_start", "time": 45 },

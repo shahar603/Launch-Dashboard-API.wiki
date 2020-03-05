@@ -43,10 +43,6 @@ Get the webcast telemetry from SpaceX's 83rd flight (AMOS-17)
 
 ```javascript
 {
-  "mission_id": "amos-17",
-  "name": "Amos-17",
-  "flight_number": 83,
-  "launch_library_id": 1388,
   "raw": [
     {
       "stage": 2,

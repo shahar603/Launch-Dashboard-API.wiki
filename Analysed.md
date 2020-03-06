@@ -42,7 +42,6 @@ Get the analysed webcast telemetry from SpaceX's 83rd flight (AMOS-17)
 <u>**Response**</u>
 
 ```javascript
-{
  [
     {
       "stage": 2,
@@ -54,7 +53,6 @@ Get the analysed webcast telemetry from SpaceX's 83rd flight (AMOS-17)
       ]
     }
   ]
-}
 ```
 
 

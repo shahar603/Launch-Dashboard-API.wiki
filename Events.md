@@ -33,13 +33,11 @@ Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Response**</u>
 ```javascript
-{
-  "events": [
+[
     { "key": "maxq", "time": 66 },
     { "key": "throttle_down_start", "time": 45 },
     { "key": "throttle_down_end", "time": 91 },
     { "key": "meco", "time": 169 },
     ...
   ]
-}
 ```

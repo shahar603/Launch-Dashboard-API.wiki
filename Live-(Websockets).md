@@ -10,7 +10,7 @@ Endpoints to provide information required to receive real time telemetry
 
 <u>**Query**</u>
 
-`https://api.launchdashboard.space/v1/live/info`
+`http://api.launchdashboard.space/v1/live/info`
 
 <u>**Example Response**</u>
 
@@ -26,7 +26,7 @@ The `telemetryType` array contains all the room names (see socket.io rooms) that
 
 <u>**Query**</u>
 
-`https://api.launchdashboard.space/v1/live/telemetry?type={type}`
+`http://api.launchdashboard.space/v1/live/telemetry?type={type}`
 
 ### Parameters
 
@@ -83,7 +83,7 @@ After you've joined a room, to receive infomation from it listen to events with 
 ```javascript
 //client.js
 var io = require('socket.io-client');
-var socket = io.connect('https://api.launchdashboard.space', {reconnect: true});
+var socket = io.connect('http://api.launchdashboard.space', {reconnect: true});
 
 // Add a connect listener
 socket.on('connect', function () {    

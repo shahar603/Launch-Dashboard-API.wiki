@@ -6,10 +6,10 @@ Supply a launch provider using the `company` (see `Company` endpoint) parameter 
 
 ### Query format
 
-* `https://api.launchdashboard.space/v1/raw/{company}?flight_number={flight_number}`
-* `https://api.launchdashboard.space/v1/raw/{company}?mission_id={mission_id}`
-* `https://api.launchdashboard.space/v1/raw/{company}?launch_library_id={launch_library_id}`
-* `https://api.launchdashboard.space/v1/raw?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v1/raw/{company}?flight_number={flight_number}`
+* `http://api.launchdashboard.space/v1/raw/{company}?mission_id={mission_id}`
+* `http://api.launchdashboard.space/v1/raw/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v1/raw?launch_library_id={launch_library_id}`
 
 
 ### Query Parameters
@@ -37,7 +37,7 @@ Get the webcast telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Query**</u>
 
-`curl -s https://api.launchdashboard.space/v1/raw/spacex?flight_number=83 | jq`
+`curl -s http://api.launchdashboard.space/v1/raw/spacex?flight_number=83 | jq`
 
 <u>**Response**</u>
 

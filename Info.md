@@ -4,13 +4,13 @@
 
 ## API Info
 #### Get readable information about Launch Dashboard API
-`https://api.launchdashboard.space`
+`http://api.launchdashboard.space`
 
 
 ## V1 Information
 #### JSON Information about version 1 of Launch Dashboard API
 
-`https://api.launchdashboard.space/v1`
+`http://api.launchdashboard.space/v1`
 
 ##### Example Response
 

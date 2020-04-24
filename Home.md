@@ -3,7 +3,7 @@ This page contains general information about Launch Dashboard API. See the sideb
 
 ## Current Version
 
-The Launch Dashboard API is currently at version 1.0.0 and is available at the following url: `https://api.launchdashboard.space`
+The Launch Dashboard API is currently at version 1.0.0 and is available at the following url: `http://api.launchdashboard.space`
 
 ## Authentication 
 

@@ -2,14 +2,14 @@
 
 ## Telemetry From a Launch
 #### Get all available telemetry (webcast, analysed and events) of a single launch.
-Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also ommit the `company` parameter by supplying only the `launch_library_id` query parameter.
+Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also omit the `company` parameter by supplying only the `launch_library_id` query parameter.
 
 ### Query format
 
-* `http://api.launchdashboard.space/v1/launches/{company}?flight_number={flight_number}`
-* `http://api.launchdashboard.space/v1/launches/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v1/launches/{company}?launch_library_id={launch_library_id}`
-* `http://api.launchdashboard.space/v1/launches?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/launches/{company}?flight_number={flight_number}`
+* `http://api.launchdashboard.space/v2/launches/{company}?mission_id={mission_id}`
+* `http://api.launchdashboard.space/v2/launches/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/launches?launch_library_id={launch_library_id}`
 
 
 ### Query Parameters
@@ -38,7 +38,7 @@ Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Query**</u>
 
-`curl -s http://api.launchdashboard.space/v1/launches/spacex?flight_number=83 | jq`
+`curl -s http://api.launchdashboard.space/v2/launches/spacex?flight_number=83 | jq`
 
 <u>**Response**</u>
 ```javascript
@@ -92,7 +92,7 @@ Get the second stage telemetry at 0.5 second intervals from the SpaceX JASON-3 m
 
 <u>**Query**</u>
 
-`http://api.launchdashboard.space/v1/launches/spacex?mission_id=jason-3&start=meco&start_offset=-3&end=ses1&end_offset=1&interval=0.5&stage=2 | jq`
+`http://api.launchdashboard.space/v2/launches/spacex?mission_id=jason-3&start=meco&start_offset=-3&end=ses1&end_offset=1&interval=0.5&stage=2 | jq`
 
 ```javascript
 {
@@ -143,7 +143,7 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
 
 ### Query format
 
-* `http://api.launchdashboard.space/v1/launches/latest/{company}`
+* `http://api.launchdashboard.space/v2/launches/latest/{company}`
 
 
 ### Query Parameters
@@ -168,7 +168,7 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
 
 <u>**Query**</u>
 
-`curl -s http://api.launchdashboard.space/v1/launches/latest/spacex | jq`
+`curl -s http://api.launchdashboard.space/v2/launches/latest/spacex | jq`
 
 <u>**Response**</u>
 ```javascript
@@ -226,10 +226,10 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 
 ### Query format
 
-* `http://api.launchdashboard.space/v1/launches/info/{company}`
-* `http://api.launchdashboard.space/v1/launches/info/{company}?flight_number={flight_number}`
-* `http://api.launchdashboard.space/v1/launches/info/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v1/launches/info/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/launches/info/{company}`
+* `http://api.launchdashboard.space/v2/launches/info/{company}?flight_number={flight_number}`
+* `http://api.launchdashboard.space/v2/launches/info/{company}?mission_id={mission_id}`
+* `http://api.launchdashboard.space/v2/launches/info/{company}?launch_library_id={launch_library_id}`
 
 ### Query Parameters
 
@@ -245,7 +245,7 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 
 <u>**Query**</u>
 
-`curl -s http://api.launchdashboard.space/v1/launches/info/spacex?flight_number=25`
+`curl -s http://api.launchdashboard.space/v2/launches/info/spacex?flight_number=25`
 
 <u>**Response**</u>
 ```javascript

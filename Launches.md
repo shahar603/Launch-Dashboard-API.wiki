@@ -2,14 +2,14 @@
 
 ## Telemetry From a Launch
 #### Get all available telemetry (webcast, analysed and events) of a single launch.
-Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also omit the `company` parameter by supplying only the `launch_library_id` query parameter.
+Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_2_id` query parameter. You can also omit the `company` parameter by supplying only the `launch_library_2_id` query parameter.
 
 ### Query format
 
 * `http://api.launchdashboard.space/v2/launches/{company}?flight_number={flight_number}`
 * `http://api.launchdashboard.space/v2/launches/{company}?mission_id={mission_id}`
 * `http://api.launchdashboard.space/v2/launches/{company}?launch_library_2_id={launch_library_2_id}`
-* `http://api.launchdashboard.space/v2/launches?launch_library_2_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/launches?launch_library_2_id={launch_library_2_id}`
 
 
 ### Query Parameters
@@ -46,7 +46,7 @@ Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
   "mission_id": "amos-17",
   "name": "Amos-17",
   "flight_number": 83,
-  "launch_library_id": 1388,
+  "launch_library_2_id": "eae177d1-3de8-4a21-ad79-fe21afac4f04",
   "raw": [
     {
       "stage": 2,
@@ -99,7 +99,7 @@ Get the second stage telemetry at 0.5 second intervals from the SpaceX JASON-3 m
     "mission_id": "jason-3",
     "name": "Jason-3",
     "flight_number": 26,
-    "launch_library_id": 155,
+    "launch_library_2_id": "de278bee-4f84-4418-a3f3-4d5b969a363f",
     "raw": [
         {
             "stage": 2,
@@ -153,7 +153,7 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
 |company|`spacex`|`string`|The launch provider's name. Used for identification|
 |mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
 |flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
-|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+|launch_library_2_id|`eae177d1-3de8-4a21-ad79-fe21afac4f04`|`number`|Identification using the id used in the launch library API|
 |start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
 |end|`419`,`meco`|`number`,`string`|End time/event of the returned telemetry|
 |start_offset|`5`,`-6`|`number`|Time to add to the `start` field (or the time at the event)|
@@ -222,7 +222,7 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
 
 When given just the `company` query parameter, a list with every launch from the given launch provider are being returned.
 
-When a launch is identified using `company` and `flight_number`, `mission_id` or `launch_library_id`, only the info about that launch is being returned
+When a launch is identified using `company` and `flight_number`, `mission_id` or `launch_library_2_id`, only the info about that launch is being returned
 
 ### Query format
 
@@ -249,5 +249,5 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 
 <u>**Response**</u>
 ```javascript
-{"mission_id":"orbcomm og2","name":"Orbcomm OG2 Mission 2","flight_number":25,"launch_library_id":226}
+{"mission_id":"orbcomm og2","name":"Orbcomm OG2 Mission 2","flight_number":25,"launch_library_2_id":"7cea85fa-b373-4896-83ae-2629f4030806"}
 ```

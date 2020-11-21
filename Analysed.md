@@ -1,15 +1,15 @@
 ## Analysed webcast telemetry of rocket launches
 
 ## Analysed webcast Telemetry From a Launch
-#### Get only the analysed telemetry of a single launch.
-Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also ommit the `company` parameter by supplying only the `launch_library_id` query parameter.
+#### Get only the analyzed telemetry of a single launch.
+Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also commit the `company` parameter by supplying only the `launch_library_2_id` query parameter.
 
 ### Query format
 
-* `http://api.launchdashboard.space/v1/analysed/{company}?flight_number={flight_number}`
-* `http://api.launchdashboard.space/v1/analysed/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v1/analysed/{company}?launch_library_id={launch_library_id}`
-* `http://api.launchdashboard.space/v1/analysed?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/analysed/{company}?flight_number={flight_number}`
+* `http://api.launchdashboard.space/v2/analysed/{company}?mission_id={mission_id}`
+* `http://api.launchdashboard.space/v2/analysed/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/analysed?launch_library_id={launch_library_id}`
 
 
 ### Query Parameters
@@ -37,7 +37,7 @@ Get the analysed webcast telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Query**</u>
 
-`curl -s http://api.launchdashboard.space/v1/analysed/spacex?flight_number=83 | jq`
+`curl -s http://api.launchdashboard.space/v2/analysed/spacex?flight_number=83 | jq`
 
 <u>**Response**</u>
 

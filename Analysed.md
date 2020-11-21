@@ -2,13 +2,13 @@
 
 ## Analysed webcast Telemetry From a Launch
 #### Get only the analyzed telemetry of a single launch.
-Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also omit the `company` parameter by supplying only the `launch_library_2_id` query parameter.
+Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_2_id` query parameter. You can also omit the `company` parameter by supplying only the `launch_library_2_id` query parameter.
 
 ### Query format
 
 * `http://api.launchdashboard.space/v2/analysed/{company}?flight_number={flight_number}`
 * `http://api.launchdashboard.space/v2/analysed/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v2/analysed/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/analysed/{company}?launch_library_2_id={launch_library_2_id}`
 * `http://api.launchdashboard.space/v2/analysed?launch_library_id={launch_library_id}`
 
 
@@ -19,7 +19,7 @@ Supply a launch provider using the `company` (see `Company` endpoint) parameter 
 |company|`spacex`|`string`|The launch provider's name. Used for identification|
 |mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
 |flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
-|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+|launch_library_2_id|`de278bee-4f84-4418-a3f3-4d5b969a363f`|`number`|Identification using the id used in the launch library API|
 |start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
 |end|`419`,`meco`|`number`,`string`|End time/event of the returned telemetry|
 |start_offset|`5`,`-6`|`number`|Time to add to the `start` field (or the time at the event)|

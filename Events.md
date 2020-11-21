@@ -2,14 +2,14 @@
 
 ## Event timestamps From a Launch
 #### Get timestamp  of a single launch.
-Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also ommit the `company` parameter by supplying only the `launch_library_id` query parameter.
+Supply a launch provider using the `company` (see `Company` endpoint) parameter and identify the launch using `flight_number`, `mission_id` or `launch_library_id` query parameter. You can also omit the `company` parameter by supplying only the `launch_library_id` query parameter.
 
 ### Query format
 
-* `http://api.launchdashboard.space/v1/events/{company}?flight_number={flight_number}`
-* `http://api.launchdashboard.space/v1/events/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v1/events/{company}?launch_library_id={launch_library_id}`
-* `http://api.launchdashboard.space/v1/events?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/events/{company}?flight_number={flight_number}`
+* `http://api.launchdashboard.space/v2/events/{company}?mission_id={mission_id}`
+* `http://api.launchdashboard.space/v2/events/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/events?launch_library_id={launch_library_id}`
 
 
 ### Query Parameters
@@ -29,7 +29,7 @@ Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
 
 <u>**Query**</u>
 
-`curl -s http://api.launchdashboard.space/v1/events/spacex?flight_number=83 | jq`
+`curl -s http://api.launchdashboard.space/v2/events/spacex?flight_number=83 | jq`
 
 <u>**Response**</u>
 ```javascript

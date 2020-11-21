@@ -8,8 +8,8 @@ Supply a launch provider using the `company` (see `Company` endpoint) parameter 
 
 * `http://api.launchdashboard.space/v2/launches/{company}?flight_number={flight_number}`
 * `http://api.launchdashboard.space/v2/launches/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v2/launches/{company}?launch_library_id={launch_library_id}`
-* `http://api.launchdashboard.space/v2/launches?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/launches/{company}?launch_library_2_id={launch_library_2_id}`
+* `http://api.launchdashboard.space/v2/launches?launch_library_2_id={launch_library_id}`
 
 
 ### Query Parameters
@@ -19,7 +19,7 @@ Supply a launch provider using the `company` (see `Company` endpoint) parameter 
 |company|`spacex`|`string`|The launch provider's name. Used for identification|
 |mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
 |flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
-|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+|launch_library_2_id|`7e9fd521-c3af-4c55-9873-93bfe9945749`|`number`|Identification using the id used in the launch library API|
 |start|`45`,`maxq`|`number`,`string`|Start time/event of the returned telemetry|
 |end|`419`,`meco`|`number`,`string`|End time/event of the returned telemetry|
 |start_offset|`5`,`-6`|`number`|Time to add to the `start` field (or the time at the event)|
@@ -176,7 +176,7 @@ Given a `company_id`(see `Company` endpoint) this endpoint returns all available
   "mission_id": "amos-17",
   "name": "Amos-17",
   "flight_number": 83,
-  "launch_library_id": 1388,
+  "launch_library_2_id`: "eae177d1-3de8-4a21-ad79-fe21afac4f04",
   "raw": [
     {
       "stage": 2,
@@ -229,7 +229,7 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 * `http://api.launchdashboard.space/v2/launches/info/{company}`
 * `http://api.launchdashboard.space/v2/launches/info/{company}?flight_number={flight_number}`
 * `http://api.launchdashboard.space/v2/launches/info/{company}?mission_id={mission_id}`
-* `http://api.launchdashboard.space/v2/launches/info/{company}?launch_library_id={launch_library_id}`
+* `http://api.launchdashboard.space/v2/launches/info/{company}?launch_library_2_id={launch_library_2_id}`
 
 ### Query Parameters
 
@@ -238,7 +238,7 @@ When a launch is identified using `company` and `flight_number`, `mission_id` or
 |company|`spacex`|`string`|The launch provider's name. Used for identification|
 |mission_id|`crs-18`|`string`|Identification using the mission name (requires the `company` parameter)|
 |flight_number|`26`|`number`|Identification using the flight number from the launch provider's first flight (requires the `company` parameter|
-|launch_library_id|`1337`|`number`|Identification using the id used in the launch library API|
+|launch_library_2_id|`eae177d1-3de8-4a21-ad79-fe21afac4f04`|`number`|Identification using the id used in the launch library API|
 
 
 ### Example

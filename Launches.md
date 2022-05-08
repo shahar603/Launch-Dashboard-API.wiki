@@ -34,18 +34,18 @@ Supply a launch provider using the `company` (see `Company` endpoint) parameter 
 
 <u>**Example 1**</u>
 
-Get all available telemetry from SpaceX's 83rd flight (AMOS-17)
+Get all available telemetry from SpaceX's 84th flight (AMOS-17)
 
 <u>**Query**</u>
 
-`curl -s http://api.launchdashboard.space/v2/launches/spacex?flight_number=83 | jq`
+`curl -s http://api.launchdashboard.space/v2/launches/spacex?flight_number=84 | jq`
 
 <u>**Response**</u>
 ```javascript
 {
   "mission_id": "amos-17",
   "name": "Amos-17",
-  "flight_number": 83,
+  "flight_number": 84,
   "launch_library_2_id": "eae177d1-3de8-4a21-ad79-fe21afac4f04",
   "raw": [
     {
